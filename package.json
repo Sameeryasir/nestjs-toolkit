@@ -1,0 +1,58 @@
+{
+  "name": "@neststripe/kit",
+  "version": "0.11.0",
+  "description": "NestJS Stripe toolkit with webhooks, Payment Links, multi-tenant, reconciliation, and Nest DX",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "neststripe": "dist/cli/nestjs-stripe.js",
+    "nestjs-stripe": "dist/cli/nestjs-stripe.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "examples"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "nestjs",
+    "stripe",
+    "payments",
+    "webhooks",
+    "typescript"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/*.test.cjs",
+    "prepublishOnly": "npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@nestjs/common": "^10.0.0 || ^11.0.0",
+    "@nestjs/core": "^10.0.0 || ^11.0.0",
+    "bullmq": "^5.0.0",
+    "stripe": "^18.0.0"
+  },
+  "peerDependenciesMeta": {
+    "bullmq": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@nestjs/common": "^11.0.0",
+    "@nestjs/core": "^11.0.0",
+    "@nestjs/testing": "^11.0.0",
+    "@types/node": "^22.0.0",
+    "stripe": "^18.0.0",
+    "typescript": "^5.8.0",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

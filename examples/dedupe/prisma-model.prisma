@@ -1,0 +1,5 @@
+model StripeWebhookEvent {
+  eventId   String   @id
+  eventType String?
+  createdAt DateTime @default(now())
+}

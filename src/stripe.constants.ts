@@ -1,0 +1,11 @@
+export const STRIPE_CLIENT = Symbol('STRIPE_CLIENT');
+export const STRIPE_OPTIONS = Symbol('STRIPE_OPTIONS');
+export const STRIPE_WEBHOOK_DEDUPE = Symbol('STRIPE_WEBHOOK_DEDUPE');
+export const STRIPE_WEBHOOK_EVENT_STORE = Symbol('STRIPE_WEBHOOK_EVENT_STORE');
+export const STRIPE_WEBHOOK_QUEUE = Symbol('STRIPE_WEBHOOK_QUEUE');
+export const STRIPE_TENANT_CREDENTIAL_PROVIDER = Symbol('STRIPE_TENANT_CREDENTIAL_PROVIDER');
+export const STRIPE_RECONCILIATION_ADAPTER = Symbol('STRIPE_RECONCILIATION_ADAPTER');
+export const STRIPE_OBSERVABILITY = Symbol('STRIPE_OBSERVABILITY');
+export const ON_STRIPE_EVENT = 'nestjs-stripe:on-stripe-event';
+export const DEFAULT_WEBHOOK_PATH = 'stripe/webhooks';
+export const STRIPE_KIT_USER_ID_METADATA_KEY = 'nestjs_stripe_user_id';

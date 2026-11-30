@@ -1,0 +1,14 @@
+model StripeWebhookEvent {
+  eventId     String    @id
+  eventType   String
+  status      String
+  claimToken  String?
+  attempts    Int       @default(0)
+  lockedUntil DateTime?
+  lastError   String?
+  payload     Json?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  @@index([status, updatedAt])
+}
